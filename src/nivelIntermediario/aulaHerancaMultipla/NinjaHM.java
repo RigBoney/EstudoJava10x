@@ -1,6 +1,6 @@
 package nivelIntermediario.aulaHerancaMultipla;
 
-public class NinjaHM {
+public abstract class NinjaHM {
 
     protected String nome;
     protected int idade;

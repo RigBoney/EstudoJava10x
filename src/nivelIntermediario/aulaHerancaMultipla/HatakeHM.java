@@ -7,7 +7,7 @@ public class HatakeHM extends NinjaHM implements AtivarSharinganHM, AtivarMangek
         super(nome, idade, rank, habilidade);
     }
 
-    //metodo para falar quem é o personagem
+    //metodo da classe mae
     @Override
     public void apresentacao() {
         super.apresentacao();
@@ -22,7 +22,7 @@ public class HatakeHM extends NinjaHM implements AtivarSharinganHM, AtivarMangek
         System.out.println("Acabei de ativar meu Mangekio!");
     }
 
-    //metodo da interface
+    //metodo da interface NinjaDeElite
     @Override
     public void ninjaDeElite(){
         System.out.println("Eu sou um ninja de elite da AMBU!");
